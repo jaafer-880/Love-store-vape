@@ -1,0 +1,885 @@
+/* ===== تنسيق عام للصفحة ===== */
+body{ 
+    margin: 0;
+    min-height: 100vh;
+  
+    /* خلفية بتدرج ناعم (فخم للمواقع والمتاجر) */
+    background: linear-gradient(
+      to bottom,
+      #000000,
+      #1a0014,
+      #2e142c
+    );
+  
+    /* تنسيق عام */
+    text-align: center;              /* توسيط النصوص */
+    font-family: Arial, sans-serif;  /* نوع الخط */
+
+}
+/* ===== عنوان الصفحة الرئيسي ===== */
+header h1{ 
+  color: pink;      /* لون العنوان */
+  font-size: 32px;     /* حجم الخط */
+  padding-right: 10px; 
+  text-shadow: 1 1 2 purple; /* مسافة من اليمين */
+} 
+
+/* ===== فقرات الهيدر ===== */
+header p{ 
+  color: #e0e0e0;   /* لون النص */
+  font-size: 18px;  /* حجم الخط */
+  margin-bottom:7px; /* مسافة أسفل الفقرة */
+}
+
+/* ===== الشعار (اللوقو) ===== */
+.logo{ 
+  width:240px;
+  max-width: 50%; /* أقصى عرض للصورة */
+  height: auto;   /* الحفاظ على الأبعاد */  
+  margin-bottom: 30px; 
+  object-fit:cover; 
+  border-radius: 20px;
+
+} 
+
+/* ===== عناوين داخل الأقسام ===== */
+main section h2,
+main section h3{ 
+  color: pink;
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  padding-bottom: 6px;
+} 
+
+/* ===== نصوص داخل الأقسام ===== */
+main section p{ 
+  color: #e0e0e0;
+  font-size: 18px;
+  margin-bottom:7px;
+} 
+
+/* ===== الفوتر ===== */
+.main-footer {
+  background-color: rgb(32, 1, 32);
+  color: pink;
+  text-align: center; 
+  width: 80%;
+  padding: 40px 20px;
+  margin: 60px auto ;
+  box-shadow: 0 0 20px rgba(255, 0, 200, 0.664); 
+  background-image:
+  radial-gradient(
+    circle to right top,
+    rgb(255, 0, 212),
+    transparent
+  ),
+  linear-gradient(
+    to bottom,
+    #be36b3,
+    #381133
+  );
+
+}
+
+/* روابط الفوتر */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.footer-links li {
+  margin: 10px 0;
+}
+
+.footer-links a {
+  color: pink;
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;;
+  display: inline-block;  
+
+}
+
+.footer-links a:hover {
+  color: plum;  
+  transform:scale(1.09) ;
+  box-shadow: 0 0 30px pink;
+}
+
+/* العناوين */
+.main-footer h3 {
+  margin: 25px 0 15px;
+  font-size: 22px;
+}
+
+.footer-title {
+  margin-top: 30px;
+  font-size: 24px;
+  color: pink;
+}
+
+/* السوشيال */
+.social {
+  margin: 20px 0;
+}
+
+.aa {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: plum; 
+
+}
+
+.platform {
+  width: 55px;
+  padding: 8px;
+  background-color: #170522;
+  border: 3px solid #690659;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(105, 6, 89, 0.6);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.platform:hover {
+  transform: scale(1.15);
+  opacity: 0.85;
+}
+
+/* زر الشراء */
+.sell-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  background-color: rgb(255, 23, 255);
+  color: pink;
+  font-weight: bold;
+  border-radius: 15px;
+  text-decoration: none;
+  box-shadow: 0 0 15px rgb(204, 7, 204);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.sell-btn:hover {
+  background-color: hotpink;
+  transform: scale(1.05);
+}
+
+
+/* ===== شريط التنقل (Navbar) ===== */
+nav {
+  background-color: rgb(72, 0, 82);
+  padding: 1rem 0;
+}
+
+/* Navbar Container */
+.links {
+  background-color: rgb(72, 0, 82);
+  padding: 1rem 0;
+  box-shadow: 0 0 50px rgb(255, 0, 255);
+}
+
+/* Navbar List */
+.links ul {
+  list-style: none;          /* إزالة النقاط */
+  display: flex;  
+  min-width: 380px;             /* ترتيب العناصر أفقياً */
+  justify-content: center;   /* توسيط العناصر أفقياً */
+  align-items: center;       /* توسيط العناصر عمودياً */
+  gap: 3.2rem;               /* مسافة بين الروابط */
+  margin: 0;
+  padding: 0;
+  font-size: 1.25rem;        /* حجم الخط نسبي */
+}
+
+/* Navbar Links */
+.links ul li a {
+  color: pink;
+  text-decoration: none;
+  font-size: 1.2em;
+  transition: all 0.3s ease;
+  padding: 0.3rem 0.5rem;
+  border-radius: 15px; 
+  font-weight: bold; 
+  text-shadow: 0 0 35px rgb(255, 197, 207), 0 0 20px purple; 
+  box-shadow: 0 0 25px rgb(187, 20, 159);
+  background-image:
+  radial-gradient(
+    circle to left top,
+    rgba(236, 12, 199, 0.514),
+    transparent
+  ),
+  linear-gradient(
+    to bottom,
+    #750c6d,
+    #9e158c
+  );
+
+}
+
+.links ul li a:hover {
+  background-color: rgba(255, 0, 212, 0.2); /* تأثير خلفية عند hover */
+  box-shadow: 0 0 15px rgb(255, 0, 212);
+  
+  background-image:
+  radial-gradient(
+    circle at top,
+    rgba(255, 0, 212, 0.548),
+    transparent
+  ),
+  linear-gradient(
+    to bottom,
+    #2e142c,
+    #1a0a18
+  );
+
+}
+.first {
+  max-width: 70vw;             /* بدل 100vh، العرض يتناسب مع الشاشة */
+  margin: 3.7em auto;
+  padding: 2rem;
+  background-color: #9113b8;   /* لون أغمق للهدوء */
+  border-radius: 1.3rem;
+  box-shadow: 0 0 50px rgba(255, 0, 140, 0.678);
+  text-align: center;
+  font-size: 1.25rem;           /* حجم خط الأب: مرن مع rem */
+
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 0, 212, 0.836),   /* ألوان أقل صخبًا */
+    rgb(29, 0, 26)
+  );
+}
+::selection{ 
+  background-color: #bb00bb; 
+  color: #eee;
+}
+.first h3 {
+  color: #ff99ff;               /* أفتح شوي من الوردي */
+  font-size: 1.6em;             /* نسبي للخط الأساسي */
+  padding: 0 0.5em;
+  margin: 0.3em auto;
+  text-shadow: 0 0 14px #ff99ff, 0 0 16px #bb00bb;
+}
+
+.first h4,
+.first p {
+  color: #cc99cc;               /* أفتح شوي من plum */
+  font-size: 1.2em;
+  margin: 0.5em 0; 
+  text-shadow: 0 0 7px #ff00f2, 0 0 8px #912991;
+}
+
+/* Responsive صغير */
+@media (max-width: 600px) {
+  .first {
+    padding: 1.5rem;
+  }
+
+  .first h3 {
+    font-size: 1.4em;
+  }
+
+  .first h4,
+  .first p {
+    font-size: 1em;
+  }
+}
+
+
+/* ===== قسم الفيب ===== */
+.vapee {
+  width: 100%;
+  max-width: 70vw;
+  margin: 50px auto;
+  padding: 2rem;
+  background-color: #151528;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgb(255, 4, 142);
+  text-align: center; 
+  font-size: 20px;   
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  background-image:
+    radial-gradient(
+      circle at top right,
+      rgb(153, 3, 128),
+      transparent
+    ),
+    linear-gradient(
+      to bottom,
+      #830c794b,
+      #4e0144
+    );
+}
+
+.vapee:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px rgb(255, 4, 142);
+}
+
+.vapee h3 {
+  color: pink;
+  font-size: 1.6em;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px pink, 0 0 20px purple;
+}
+
+.vapee p {
+  font-size: 1.2em;
+  margin: 10px 0;
+  color: plum;
+  text-shadow: 0 0 5px rgb(255, 0, 212);
+}
+
+
+/* ===== قسم الدفع ===== */
+
+/* ===== الفوتر المصغر ===== */
+.page-footer {
+  background-color: #170522; 
+  padding: 25px; 
+  border: #690659 4px solid; 
+  border-radius:20px;  
+  max-width: 700px;
+  width: 90%;
+  margin:0 auto; 
+  box-shadow: 0 0 15px rgba(105, 6, 89, 0.5);
+}
+
+/* ===== روابط السوشيال ===== */
+.social-link {
+  display: inline-block;
+  margin: 10px;
+  color: #ddd;
+  text-decoration: none;
+}
+
+.social-link img {
+  width: 40px;
+  display: block;
+  margin: auto;
+}
+
+.social-link:hover {
+  transform: scale(1.1);
+}
+
+/* ===== صندوق رئيسي ===== */
+
+.platform {
+  width: 130px;
+  padding: 7px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.platform:hover { 
+  
+  transform: scale(1.1);
+  opacity: 0.85; 
+}
+.card {
+  flex: 1 1 22%;              /* 4 كروت بالصف */
+  min-width: 12rem;           /* يمنع الكارد يصغر زيادة */
+  margin: 5rem 1rem 2rem 1rem;
+  background-color: #2e142c;
+  border-radius: 1rem;
+  padding: 1rem;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 0 1.6rem rgb(255, 0, 212);
+  flex-direction: row-reverse;
+  /* transition لكل الخصائص المهمة */
+  transition: background 0.3s ease-out, box-shadow 0.3s ease-out, transform 0.2s ease-out;
+
+  background-image:
+    radial-gradient(
+      circle at top left,
+      rgba(255, 0, 212, 0.6),
+      transparent 60%
+    ),
+    linear-gradient(
+      to bottom,
+      #2e142c,
+      #1a0a18
+    );
+
+  /* animation */
+  
+}
+
+.card:hover {
+  transform: scale(1.05) translateY(-12px) ;
+  box-shadow: 0 0 2.8rem rgb(255, 0, 212);
+}
+
+.card img { 
+  width: 100%; 
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+} 
+
+.card h3, .tit { 
+  color: pink; 
+  font-size: 1.6rem;
+  padding: 0.6rem 0.3rem;  
+  margin-top: 0.6rem; 
+  text-shadow: 0 0 0.6rem pink, 0 0 1.2rem purple;
+} 
+
+.card h4 { 
+  font-size: 1rem;
+  padding: 0.5rem 0;  
+  margin: 0.5rem 0; 
+  color: pink;
+  border: 0.5rem solid rgb(197, 54, 185); 
+  border-radius: 2rem;
+  text-shadow: 0 0 0.9rem purple;
+  background-image:  
+    radial-gradient(circle at top left, rgb(255, 0, 212), transparent 60%), 
+    linear-gradient(to right top, rgb(95, 3, 95), rgb(46, 20, 44));
+}
+
+
+
+  
+  .btn {
+    display: inline-block;
+    width: 55%;
+    padding: 0.6rem 0; 
+    margin: 0.6rem 0.9rem 0.6rem; 
+    background:
+      radial-gradient(circle at top left, rgb(255, 0, 212), transparent 60%),
+      linear-gradient(to right top, rgb(95, 3, 95), rgb(46, 20, 44));
+    color: pink;
+    font-weight: bold;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 0 1.5rem rgb(255, 14, 255);
+    transition: background 0.3s ease-out, box-shadow 0.3s ease-out, transform 0.2s ease-out;
+    position: relative; 
+    text-align: center;
+  }
+  
+  .btn:hover { 
+    box-shadow: 0 0 30px rgb(170, 0, 133);  
+    background-image:
+      radial-gradient(
+        circle at top,
+        rgba(255, 0, 212, 0.35),
+        transparent
+      ),
+      linear-gradient(
+        to bottom,
+        #aa159e,
+        #420039
+      );
+    transform:  scale(1.05) ;  
+  }
+  
+
+.father{ 
+    display: flex;           /* تصف الكارتات جنب بعض */
+    justify-content:start; /* يوسّطهم أفقياً */
+    gap: 25px;           /* مسافة بين كل كارت */
+    flex-wrap: wrap;         /* اذا الشاشة صغيرة ينزل للكارت الثاني */
+    margin: 0 150px;       /* مسافة من الأعلى والأسفل */
+    max-width: 1000px;     /* الحد الأقصى للمساحة */
+} 
+.fatth{ 
+  display: flex;           /* تصف الكارتات جنب بعض */
+  justify-content:space-between; /* يوسّطهم أفقياً */
+  gap: 40px;           /* مسافة بين كل كارت */
+  flex-wrap: wrap;         /* اذا الشاشة صغيرة ينزل للكارت الثاني */
+  margin: 0 auto 15px;       /* مسافة من الأعلى والأسفل */
+  max-width: 1000px;  
+
+} 
+/* الحاوية الرئيسية للكاردات */
+.cards-container {
+  display: flex;
+  gap: 30px;                 /* مسافة ثابتة بين الكاردات */
+  flex-wrap: wrap;           /* ينزل الكارد إذا صغرت الشاشة */
+  justify-content: center;   /* توسيط الكاردات */
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 10px; 
+}
+
+/* الكارد */
+.cardd {
+  flex: 1 1 15.6rem;          /* ≈ 250px */
+  max-width: 18.75rem;        /* ≈ 300px */
+  padding: 1.5rem;            /* ≈ 25px */
+
+  border-radius: 1.1rem;
+  border: 0.7rem solid rgb(168, 47, 158);
+
+  background-image: 
+    radial-gradient(
+      circle at top,
+      rgba(255, 0, 212, 0.35),
+      transparent
+    ),
+    linear-gradient(
+      to bottom,
+      #aa159e,
+      #420039
+    );
+
+  box-shadow: 0 0 1.1rem rgb(255, 0, 140);
+  text-align: center;
+
+  transition: 
+    transform 0.5s ease,
+    box-shadow 0.3s ease;
+}
+
+/* hover احترافي */
+.cardd:hover {
+  box-shadow: 0 0 2rem rgb(255, 0, 179); 
+  transform: translateY(-8px) scaleX(1.1) ; 
+  
+}
+
+
+
+
+/* النص داخل الكارد */
+.serves h5 {
+  font-size: 22px;
+  color: rgb(255, 0, 128);
+  margin-bottom: 8px; 
+  text-shadow: 0 0 10px purple, 0 0 7px pink;
+}
+
+.serves p {
+  font-size: 16px;
+  color: #ffd6f0;
+  line-height: 1.6;
+}
+
+
+.section-title {
+  text-align: center;
+  color: pink;
+  font-size: 28px;
+  margin-bottom: 30px; 
+  margin-top: 50px;
+}
+.father{ 
+  display: flex;           
+  justify-content:start; 
+  gap: 25px;           
+  flex-wrap: wrap;        
+  margin: 0 auto;       
+  max-width: 1000px; 
+  
+} 
+.sahba { 
+  border: #690659 solid 8px; 
+  border-radius: 8px; 
+  box-shadow: 0 0 25px rgb(255, 0, 212);  
+  width: 16.4rem;
+  background-color: #2e142c;  
+  text-align: center; 
+  padding: 7px;   
+  font-size: 20px;
+  margin-top: 28px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-image:
+  radial-gradient(
+    circle at top,
+    rgba(255, 0, 212, 0.35),
+    transparent
+  ),
+  linear-gradient(
+    to bottom,
+    #2e142c,
+    #1a0a18
+  );
+  flex-shrink: 0;
+  
+}
+
+.sahba:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgb(255, 0, 212);
+}
+
+.sahba img{  
+  width: 100%; height: auto;   
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}  
+.sahba h3{  
+  color: pink;  
+  font-size: 24px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   ; 
+  font-size: 1.4em;
+}  
+.sahba ul{ 
+   color: rgb(255, 0, 255);  
+   padding: 8px;   
+   font-size: 1.5rem;  
+   list-style: none;
+} 
+ul li::before {
+  content: "★";      /* أيقونة أو نص قبل العنصر */
+  color: #d85f9c;    /* لون النجمة */
+  margin-right: 0.5rem; 
+}
+ 
+ul li::after {
+  content: "★";      /* أيقونة أو نص قبل العنصر */
+  color: #d85f9c;    /* لون النجمة */
+  margin-left: 0.6rem; 
+}
+ 
+.sahba h4{ 
+  font-size: 1rem; /* بدل 16px */
+    padding: 0.5rem 0;  
+    margin: 0.5rem 0; 
+    color: pink;
+    border: 0.5rem solid rgb(197, 54, 185); 
+    border-radius: 2rem;
+    text-shadow: 0 0 0.9rem purple;
+    background-image:  
+      radial-gradient(circle at top left, rgb(255, 0, 212), transparent 60%), 
+      linear-gradient(to right top, rgb(95, 3, 95), rgb(46, 20, 44));
+
+}
+
+.sell {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: rgb(87, 0, 87);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgb(255, 0, 212);
+  text-align: center;
+}
+
+.sell h2 {
+  color: pink;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.sell-btn {
+  display: inline-block;
+  width: 40%;
+  padding: 12px 0;
+  margin: 25px 15px 10px;
+
+  background-color: rgb(255, 23, 255);
+  color: plum;
+  font-weight: bold;
+  text-decoration: none;        /* مهم للرابط */
+  border-radius: 15px;
+  cursor: pointer;
+  border: none;
+
+  box-shadow: 0 0 15px rgb(255, 0, 255);
+
+  transition: 
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.2s ease; 
+     
+    background-image: radial-gradient(
+      circle,
+    rgba(255, 0, 212, 0.35),
+    rgba(46, 20, 44, 1)
+  );
+}
+
+.sell-btn:hover { 
+  background-image: radial-gradient(
+    circle,
+  rgba(255, 0, 212, 0.35),
+  rgb(119, 15, 110)
+);
+  background-color: hotpink;
+  box-shadow: 0 0 20px rgb(235, 4, 235);
+  transform: scale(1.05);
+}
+
+.product-card {
+
+    height: 370px;
+    padding: 20px; 
+    margin-top: 30px; 
+    border-radius: 30px;
+    color: white;
+
+    background-image:
+      linear-gradient(rgba(2, 2, 2, 0.78), rgba(3, 3, 3, 0.86)),
+      url("img/coco.jpg");   /* ← هنا ; مهمه */
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+  
+.product-card h3,
+.product-card p {
+  font-size: 2em;
+  color: rgba(201, 54, 169, 0.637);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 50px 0;
+  text-align: center; 
+  text-shadow: 0 0 16px brown;
+}
+
+.test{ 
+  position: absolute;
+  top: -13px;
+  right: -20px;  
+
+ background-image: 
+  radial-gradient(
+        circle at top left,
+        rgb(255, 0, 212),
+        transparent 60%
+      ),
+      linear-gradient(
+        to right top,
+        rgb(95, 3, 95),
+        rgb(46, 20, 44)
+      ); 
+
+  color: rgb(255, 0, 234);
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 10px;
+
+  box-shadow:
+    0 0 24px #ff4dff,
+    0 0 20px #ff00ff;
+
+  text-transform:uppercase;
+}
+
+/* ========================= */
+/* ===== RESPONSIVE ======= */
+/* ========================= */
+
+/* تابلت */
+@media (max-width: 992px) {
+
+  .links ul {
+    gap: 1.8rem;
+    font-size: 1.1rem;
+    min-width: auto; /* حل مشكلة الكسر */
+  }
+
+  .first,
+  .vapee {
+    max-width: 90vw;
+  }
+
+  .father {
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  .card {
+    flex: 1 1 45%; /* كاردين بالصف */
+  }
+
+  .sell-btn {
+    width: 60%;
+  }
+}
+
+
+/* موبايل */
+@media (max-width: 600px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  /* Navbar */
+  .links ul {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+
+  .links ul li a {
+    font-size: 1rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  /* Header */
+  .first {
+    max-width: 95vw;
+    padding: 1.2rem;
+  }
+
+  .first h3 {
+    font-size: 1.2em;
+  }
+
+  .first h4,
+  .first p {
+    font-size: 1em;
+  }
+
+  /* أقسام */
+  .vapee {
+    max-width: 95vw;
+    padding: 1.2rem;
+  }
+
+  /* كاردات */
+  .father {
+    margin: 0 auto;
+    gap: 15px;
+  }
+
+  .card,
+  .sahba,
+  .cardd {
+    flex: 1 1 100%; /* كارد واحد بالصف */
+    max-width: 100%;
+  }
+
+  .card h3,
+  .sahba h3 {
+    font-size: 1.3rem;
+  }
+
+  /* أزرار */
+  .btn,
+  .sell-btn {
+    width: 85%;
+    margin: 15px auto;
+  }
+
+  /* Footer */
+  .main-footer {
+    width: 95%;
+    padding: 25px 10px;
+  }
+
+  .platform {
+    width: 45px;
+  }
+
+  .product-card {
+    height: auto;
+    padding: 30px 15px;
+  }
+
+  .product-card h3,
+  .product-card p {
+    font-size: 1.4em;
+    margin: 25px 0;
+  }
+}
